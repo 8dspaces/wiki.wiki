@@ -9,11 +9,11 @@ This is a Note for deploying python app to heroku
 
 2. Install Heroku Toolbelt (this will give cli for heroku)
 
-    > a reference page for an install issue
+    > a reference page for an install issue    
     > https://github.com/heroku/heroku/issues/1758 
 
 3. prepare an python app 
 
-    `$ git clone https://github.com/heroku/python-getting-started.git
+    `$ git clone https://github.com/heroku/python-getting-started.git  
     `$ cd python-getting-started
 
