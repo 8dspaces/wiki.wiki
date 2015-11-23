@@ -14,6 +14,6 @@ This is a Note for deploying python app to heroku
 
 3. prepare an python app 
 
-    `$ git clone https://github.com/heroku/python-getting-started.git    
-    `$ cd python-getting-started
+    $ git clone https://github.com/heroku/python-getting-started.git    
+    $ cd python-getting-started
 
